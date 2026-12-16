@@ -1,0 +1,16 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# VS Code workspace settings
+.vscode/
+# Keep employee data and generated reports private
+data/
+outputs/
