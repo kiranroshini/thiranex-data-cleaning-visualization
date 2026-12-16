@@ -129,7 +129,7 @@ Note: The filtered department-level results are based on different sample sizes.
 
 ## Project Structure
 
-## Project Structure
+
 
 ```text
 thiranex-data-cleaning-visualization/
