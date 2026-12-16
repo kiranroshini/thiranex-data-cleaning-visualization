@@ -39,6 +39,8 @@ The dataset contains employee information with the following columns:
 - **Join_Date:** Employee joining date
 - **Department:** Employee department
 
+Dataset availability: The original employee dataset and generated output files are excluded from this public repository to protect data privacy. To run the project, place the authorized Excel dataset inside the data/ folder using the filename expected by the Python code.
+
 ## Project Workflow
 
 ### 1. Data Loading
@@ -127,34 +129,27 @@ Note: The filtered department-level results are based on different sample sizes.
 
 ## Project Structure
 
+## Project Structure
+
 ```text
 thiranex-data-cleaning-visualization/
-│
-├── data/
-│   └── sample_data_cleaning_project.xlsx
-│
-├── outputs/
-│   ├── final_cleaned_employee_data.xlsx
-│   ├── department_salary_analysis.csv
-│   ├── project_summary.txt
-│   └── [Generated visualization charts]
-│
-├── reports/
 │
 ├── main.py
 ├── data_cleaning.py
 ├── analysis.py
 ├── visualization.py
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
+**Note:** The `data/` and `outputs/` folders are created or maintained locally and are excluded from this public repository for data privacy.
 ## How to Run the Project
 
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/kiranroshini/thiranex-data-cleaning-visualization.git
 ```
 
 ### Step 2: Navigate to the Project Folder
